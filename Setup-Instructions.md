@@ -23,3 +23,6 @@
 ### 6. You can now double-click the project or press Edit to open it. You can also run the project without opening the editor by pressing Run.
 
 ![6](https://image.ibb.co/gDGRQR/new6.jpg)
+
+### Next:
+### <a href="https://github.com/clbhundley/Free-Cities-Godot/wiki/Godot:-Crash-Course">Godot Basics</a>
