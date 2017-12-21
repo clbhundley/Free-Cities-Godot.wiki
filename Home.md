@@ -1,5 +1,5 @@
 
-# Setup instructions:
+# Setup Instructions:
 
 ### If you haven't done so already, **<a href="https://godotengine.org/download">Download Godot.</a>**
 
