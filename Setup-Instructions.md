@@ -1,6 +1,3 @@
-
-# Setup Instructions:
-
 ### If you haven't done so already, **<a href="https://godotengine.org/download">Download Godot.</a>**
 
 ### 1. Create a new folder in an accessible location and place the Godot executable file inside.
