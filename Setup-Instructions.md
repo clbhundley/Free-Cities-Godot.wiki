@@ -25,4 +25,4 @@
 ![6](https://image.ibb.co/gDGRQR/new6.jpg)
 
 ### Next:
-### <a href="https://github.com/clbhundley/Free-Cities-Godot/wiki/Godot:-Crash-Course">Godot Basics</a>
+### <a href="https://github.com/clbhundley/Free-Cities-Godot/wiki/Godot-Basics">Godot Basics</a>
