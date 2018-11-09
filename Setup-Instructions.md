@@ -1,7 +1,7 @@
 ### You will need:
 * An empty folder on your desktop
-* Godot engine - **<a href="https://godotengine.org/download/windows" target="_blank">Download</a>**
-* Free Cities repository - **<a href="https://github.com/clbhundley/Free-Cities-Godot" target="_blank">Download</a>**
+* Godot engine - **<a href="https://godotengine.org/download/windows"target="_blank">Download</a>**
+* Free Cities repository - **<a href="https://github.com/clbhundley/Free-Cities-Godot"target="_blank">Download</a>**
 
 ### To download the repository, use the link provided above and download the zip file as shown:
 ![1](https://image.ibb.co/cTWtkA/1.jpg)
